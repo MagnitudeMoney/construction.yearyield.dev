@@ -1,9 +1,0 @@
-# Construction
-
-What will my jobs bring in this year?
-
-Count by job. It works out draws, retainage, change orders, overruns and what you carry until you're paid.
-
-- Not open yet. A person can ask for it at https://construction.yearyield.dev/ and get an email when it opens.
-- Every industry: https://yearyield.dev/llms.txt
-- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
